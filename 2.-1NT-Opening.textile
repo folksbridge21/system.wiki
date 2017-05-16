@@ -1,8 +1,8 @@
 Responder:
-* • 2C = none game forcing (GF) Stayman
-* • 2D = transfers to heart
-> * o 2H 正常转换叫，无4张配合，或4张配合但低限4-3-3-3型
-> * o 2NT 4张配合超级接受，高限3-4-3-3型，或双张D且除去双张中可能的QJ后仍至少15点
+* 2C = none game forcing (GF) Stayman
+* 2D = transfers to heart
+    * 2H 正常转换叫，无4张配合，或4张配合但低限4-3-3-3型
+    * 2NT 4张配合超级接受，高限3-4-3-3型，或双张D且除去双张中可能的QJ后仍至少15点
 > > * 应叫人3C进一步询问
 > > * § 3H 4-3-3-3型
 > > * § 4H D双张型
