@@ -1,4 +1,3 @@
 # Welcome to the folksbridge21 wiki!
 
-## The pages starting with S* are for Folksbridge System Notes.
-## The pages starting with C* are for Folksbridge Conventions.
+## S* pages are for System Notes and C* for Conventions.
