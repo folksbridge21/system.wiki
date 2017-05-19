@@ -10,7 +10,7 @@ Folksbridge民桥2/1叫牌系统是在多伦多牌手张晓东提供的简单2/1
 
 [https://github.com/folksbridge21/system/wiki](https://github.com/folksbridge21/system/wiki)
 
-[forksbridge21 ACBL Convention Card in PDF](https://github.com/folksbridge21/system/blob/master/Folks_Bridge_2o1M_Basic_ACBL_CC__v1_06.pdf)
+[Folksbridge21 ACBL Convention Card in PDF](https://github.com/folksbridge21/system/blob/master/Folks_Bridge_2o1M_Basic_ACBL_CC__v1_06.pdf)
 
 
 
