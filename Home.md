@@ -1,4 +1,4 @@
-# Welcome to the folksbridge21 Wiki v1.0!
+# 欢迎使用 folksbridge21 Wiki!
 
 * S# pages are for System Notes
 * C# for Conventions
