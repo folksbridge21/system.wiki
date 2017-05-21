@@ -4,6 +4,7 @@
 * S# pages are for System Notes
 * C# for Conventions
 * D# for Defensive Biddings
+* I# for New ideas still in incubator
 
 Folksbridge民桥2/1叫牌系统是在多伦多牌手张晓东提供的简单2/1系统上，融合了多伦多牌手们(张晓东/杜春/孟鸣/王岩/吴凯宇/胡正辉/李慧林/John Ren/Mike Xue/Marc Dai/Mark Wang)的意见，以及王建坚科学自然体系和最新北美比较流行的一些处理，经过几个月的详细讨论后，于2017年初由吴凯宇(bboid:gta)执笔定稿，设计原则是简单记忆量小但现代实用，本系统还在不断完善之中。
 
