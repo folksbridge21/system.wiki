@@ -1,6 +1,6 @@
 # 欢迎使用 folksbridge21 Wiki!
 
-标注&#9872;为可选，&#9873;为外挂部分，在基本系统之外用户可自由搭配选用
+标注&#9872;为可选，&#9873;为外挂替换部分，在基本系统之外用户可自由搭配选用
 * S# pages are for System Notes
 * C# for Conventions
 * D# for Defensive Biddings
