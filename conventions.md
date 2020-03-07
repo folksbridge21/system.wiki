@@ -34,49 +34,48 @@ Jacobe transfer<br/>
  
 
 
-Weak Two open
-Ogust
-new suit: one round forcing
+# Weak Two open
+Ogust<br/>
+new suit: one round forcing<br/>
 
-2NT open
-Puppet Stayman
-3S: minor stayman, 3NT natural
-
-
-2C Open
-Kokish
-2C-2D-2H-2S-2NT: 25-26
-2C-2D-2H-2S-2NT-3C/3D: C+H/D+H
-2C-2D-2H-2S-3H/3S: H/S single suit
-2C-2D-2S-2N-3C/3D: S+C/D
-bypassing the relay - transfer to 6+ broken suit
-	2C-2D-2H-2NT: transfer to C
-	2C-2D-2H-3C: transfer to D
-	2C-2D-2H-3D: transfer to H
-        2C-2D-2H-3H: transfer to S 
+# 2NT open
+Puppet Stayman<br/>
+3S: minor stayman, 3NT natural<br/>
 
 
+# 2C Open
+Kokish<br/>
+2C-2D-2H-2S-2NT: 25-26<br/>
+2C-2D-2H-2S-2NT-3C/3D: C+H/D+H<br/>
+2C-2D-2H-2S-3H/3S: H/S single suit<br/>
+2C-2D-2S-2N-3C/3D: S+C/D<br/>
+bypassing the relay - transfer to 6+ broken suit<br/>
+	2C-2D-2H-2NT: transfer to C<br/>
+	2C-2D-2H-3C: transfer to D<br/>
+	2C-2D-2H-3D: transfer to H<br/>
+        2C-2D-2H-3H: transfer to S <br/>
 
-Slam Bidding
-RKC 14/30
-Minorwood
+
+# Slam Bidding
+RKC 14/30<br/>
+Minorwood<br/>
 
 
-Gampling 3NT
-4C pass or correct, 4D ask short, 4NT ask side Q 
+# Gampling 3NT
+4C pass or correct, 4D ask short, 4NT ask side Q <br/>
 
 
-Defensive Bidding
-Michaels 
-Maximal Overcall Double
-Lebensohl
-Snapdragon double
-modified Cappelletti (2C-2 Majors, 2D- 1 Major, 2H-H and minor, 2S-S and minor, X - 4M5m)
-Defense against forcing 1C and 2C: X = Majors; NT = minors
-negative double to 4H
-supportive double to 2H 
-responsive double to 3S
+# Defensive Bidding
+Michaels <br/>
+Maximal Overcall Double<br/>
+Lebensohl<br/>
+Snapdragon double<br/>
+modified Cappelletti (2C-2 Majors, 2D- 1 Major, 2H-H and minor, 2S-S and minor, X - 4M5m)<br/>
+Defense against forcing 1C and 2C: X = Majors; NT = minors<br/>
+negative double to 4H<br/>
+supportive double to 2H <br/>
+responsive double to 3S<br/>
 
-Signalling
+# Signalling
 UDCA
 
