@@ -95,6 +95,8 @@ XY Z or XY 1NT? On/Off on passed hand, X and Overcall?<br/>
 1C-1H-2D reverse <br/>
 Opps overcall 1NT
 1C-X-2D?
+1m-(1NT)-capp?
+
 
 ## Major Open
 1S-3C and reverse bergen<br/>
