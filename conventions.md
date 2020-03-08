@@ -96,6 +96,8 @@ XY Z or XY 1NT? On/Off on passed hand, X and Overcall?<br/>
 Opps overcall 1NT
 1C-X-2D?
 1m-(1NT)-capp?
+1C-1H-3H(solid D?)
+
 
 
 ## Major Open
