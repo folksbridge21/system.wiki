@@ -97,6 +97,7 @@ Opps overcall 1NT
 1C-X-2D?
 1m-(1NT)-capp?
 1C-1H-3H(solid D?)
+1H-(1NT)-2NT (55 minors?)
 
 
 
