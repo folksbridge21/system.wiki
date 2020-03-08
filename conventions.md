@@ -94,6 +94,7 @@ bid after 1D-1H/S-3C<br/>
 XY Z or XY 1NT? On/Off on passed hand, X and Overcall?<br/>
 1C-1H-2D reverse <br/>
 Opps overcall 1NT
+1C-X-2D?
 
 ## Major Open
 1S-3C and reverse bergen<br/>
@@ -112,6 +113,7 @@ Serious 3NT?
 2C - 2NT (55 minors)
 
 Lebensohl
+
 
 
 
