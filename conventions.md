@@ -81,8 +81,15 @@ UDCA<br/>
 
 
 # Discussion Points
+## minor open
 Reverse Flannery<br/>
 Inverted Minor, On/Off on passed hand, X or overcall<br/>
 bid after 1D-1H/S-3C<br/>
-Reverse Bergen after pass-1S<br/>
 XY Z or XY 1NT? On/Off on passed hand, X and Overcall?<br/>
+1C-1H-2D reverse <br/>
+Opps overcall 1NT
+
+Major Open
+Reverse Bergen after pass-1S<br/>
+
+
