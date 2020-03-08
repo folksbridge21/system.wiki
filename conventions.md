@@ -75,6 +75,12 @@ Defense against forcing 1C and 2C: X = Majors; NT = minors<br/>
 negative double to 4H<br/>
 supportive double to 2H <br/>
 responsive double to 3S<br/>
+against Precision: 
+(1C)-Dbl: H+S, at least 4-4
+(1C)-1D: single suited
+(1C)-1H: H+minor
+(1C)-1S: S+minor
+(1C)-1NT: C+D
 
 # Signalling
 UDCA<br/>
@@ -89,7 +95,26 @@ XY Z or XY 1NT? On/Off on passed hand, X and Overcall?<br/>
 1C-1H-2D reverse <br/>
 Opps overcall 1NT
 
-Major Open
-Reverse Bergen after pass-1S<br/>
+## Major Open
+1S-3C and reverse bergen<br/>
+1H-2S sequence<br/>
+Serious 3NT?
+
+## 1NT open
+1NT (X) ?
+
+## Against NT/Michaels overcalls
+
+1M - (X) - transfer?
+
+2C Open
+2C - 2D - 3H/3S (4HS+5D)
+2C - 2NT (55 minors)
+
+Lebensohl
+
+
+
+
 
 
